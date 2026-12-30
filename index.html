@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="googlebot" content="noindex,nofollow">
+  <meta name="description" content="UNLISTED — Private Offer. By invitation only.">
+  <meta name="theme-color" content="#F5F3EE">
+  <title>UNLISTED — By Invitation</title>
+  <link rel="icon" type="image/png" href="assets/img/unlisted-mark-dark-512.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-gate">
+
+  <div class="gate-top">
+    <p class="label">Private Offer — By Invitation</p>
+    <div class="lang-switch lang-switch--bare" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="false">EN</button><i>|</i><button type="button" data-lang="ko" aria-pressed="true">KR</button>
+    </div>
+  </div>
+
+  <main class="gate">
+    <div class="gate-card">
+      <img class="gate-mark" src="assets/img/unlisted-stacked-dark-transparent.svg" alt="UNLISTED — Private Offer" width="124" height="124">
+
+      <p class="gate-lead" data-ko="이 목록은 공개되지 않습니다." data-en="This list is not public.">이 목록은 공개되지 않습니다.</p>
+
+      <p class="gate-sub" data-ko="초대받은 분에게만 열리는 비공개 오퍼입니다." data-en="A private offer, open by invitation only.">초대받은 분에게만 열리는 비공개 오퍼입니다.</p>
+      <p class="gate-sub gate-sub--tight" data-ko="이번 주 세 점. 가격은 공개하지 않습니다." data-en="Three lots this week. Prices are never shown.">이번 주 세 점. 가격은 공개하지 않습니다.</p>
+
+      <form id="inviteForm" class="invite" novalidate>
+        <label class="label" for="inviteCode">Invitation Code</label>
+        <div class="invite-row">
+          <input id="inviteCode" name="code" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="U-0001" maxlength="10" aria-describedby="inviteMsg">
+          <button class="btn" type="submit">Enter</button>
+        </div>
+        <p id="inviteMsg" class="msg" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="gate-rule">or</div>
+
+      <div class="waitlist" id="waitlist">
+        <p class="gate-caption" data-ko="초대코드가 없으신가요?" data-en="No invitation code?">초대코드가 없으신가요?</p>
+        <button class="link-arrow link-arrow--btn" id="waitToggle" type="button" aria-expanded="false" aria-controls="waitForm">Request Access <span aria-hidden="true">→</span></button>
+
+        <form id="waitForm" class="wait-form" hidden novalidate>
+          <div class="field">
+            <label class="label" for="wNick">Nickname</label>
+            <input id="wNick" type="text" maxlength="24" placeholder="예: 튜브수집가" data-ph-ko="예: 튜브수집가" data-ph-en="e.g. tube_collector" autocomplete="nickname">
+          </div>
+          <div class="field">
+            <label class="label" for="wEmail">Email</label>
+            <input id="wEmail" type="email" placeholder="name@example.com" autocomplete="email">
+          </div>
+          <button class="btn" type="submit">Join the Waiting List</button>
+          <p class="fineprint" data-ko="이름·전화번호·주소는 받지 않습니다. 초대 시 이 이메일로 코드를 보냅니다." data-en="No real name, phone or address is collected. Your code arrives at this email.">이름·전화번호·주소는 받지 않습니다. 초대 시 이 이메일로 코드를 보냅니다.</p>
+          <p id="waitMsg" class="msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+
+    <div class="gate-meta">
+      <p class="label gate-counter">CURRENT OFFER: 3 LOTS · ADMITTED: 37 / 100 (SAMPLE)</p>
+    </div>
+  </main>
+
+  <footer class="gate-foot">
+    <span>사업자 정보</span><i>·</i><span>이용약관</span><i>·</i><span>개인정보처리방침</span>
+    <span class="gate-foot__proto">Prototype — demo code U-0001</span>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="MC cartridge — geometric diagram">
+  <g fill="none" stroke="#101012" stroke-opacity="0.79" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+    <!-- axis -->
+    <line x1="240" y1="30" x2="240" y2="330" stroke-dasharray="2 6" stroke-opacity="0.36"/>
+    <!-- body -->
+    <rect x="146" y="78" width="188" height="104" rx="9"/>
+    <rect x="158" y="90" width="164" height="80" rx="5" stroke-opacity="0.28"/>
+    <!-- mounting holes -->
+    <circle cx="178" cy="102" r="7"/>
+    <circle cx="302" cy="102" r="7"/>
+    <path d="M178 95 v14 M171 102 h14" stroke-opacity="0.38"/>
+    <path d="M302 95 v14 M295 102 h14" stroke-opacity="0.38"/>
+    <!-- centre window -->
+    <rect x="204" y="118" width="72" height="34" rx="17" stroke-opacity="0.58"/>
+    <circle cx="240" cy="135" r="4" stroke-opacity="0.64"/>
+    <!-- cantilever -->
+    <path d="M234 170 L238.6 258"/>
+    <path d="M246 170 L241.4 258"/>
+    <!-- stylus -->
+    <circle cx="240" cy="262" r="2.6" fill="#101012" fill-opacity="0.78" stroke="none"/>
+    <!-- sweep -->
+    <path d="M206 262 a34 10 0 0 0 68 0" stroke-opacity="0.36" stroke-dasharray="2 4"/>
+    <!-- dimension ticks -->
+    <line x1="112" y1="78" x2="112" y2="182" stroke-opacity="0.38"/>
+    <line x1="108" y1="78" x2="116" y2="78" stroke-opacity="0.38"/>
+    <line x1="108" y1="182" x2="116" y2="182" stroke-opacity="0.38"/>
+    <!-- callouts -->
+    <path d="M309 102 h22" stroke-opacity="0.38"/>
+    <path d="M250 214 h50" stroke-opacity="0.38"/>
+    <path d="M243 262 h62" stroke-opacity="0.38"/>
+  </g>
+  <g fill="#101012" fill-opacity="0.62" font-family="Helvetica, Arial, sans-serif" font-size="8.5" letter-spacing="2.2">
+    <text x="336" y="105">MOUNT</text>
+    <text x="303" y="217">CANTILEVER</text>
+    <text x="308" y="265">STYLUS</text>
+    <text x="28" y="134" transform="rotate(-90 28 134)">BODY 104</text>
+  </g>
+  <g fill="#101012" fill-opacity="0.43" font-family="Helvetica, Arial, sans-serif" font-size="8" letter-spacing="1.6">
+    <text x="40" y="334">FIG. 02 — MC CARTRIDGE</text>
+    <text x="350" y="334">1 : 1</text>
+  </g>
+</svg>
