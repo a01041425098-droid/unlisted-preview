@@ -3,31 +3,34 @@
    Quiet luxury: ivory / obsidian / hairline rules / no ornament
    ============================================================ */
 
+/* Fonts — woff2, subset to the glyphs this site actually uses.
+   (2026-12-31: Pretendard Variable 2.06MB -> 92KB; Cormorant Garamond .ttf 290KB -> ~18KB each.)
+   Any glyph outside the subset falls back to the system stack in --sans / --serif. */
 @font-face {
   font-family: 'Cormorant Garamond';
-  src: url('../fonts/CormorantGaramond-Regular.ttf') format('truetype');
+  src: url('../fonts/CormorantGaramond-Regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: 'Cormorant Garamond';
-  src: url('../fonts/CormorantGaramond-Medium.ttf') format('truetype');
+  src: url('../fonts/CormorantGaramond-Medium.woff2') format('woff2');
   font-weight: 500 600;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: 'Cormorant Garamond';
-  src: url('../fonts/CormorantGaramond-Italic.ttf') format('truetype');
+  src: url('../fonts/CormorantGaramond-Italic.woff2') format('woff2');
   font-weight: 400;
   font-style: italic;
   font-display: swap;
 }
 @font-face {
   font-family: 'Pretendard Variable';
-  src: url('../fonts/PretendardVariable.woff2') format('woff2-variations'),
-       url('../fonts/PretendardVariable.woff2') format('woff2');
+  src: url('../fonts/PretendardVariable-subset.woff2') format('woff2-variations'),
+       url('../fonts/PretendardVariable-subset.woff2') format('woff2');
   font-weight: 45 920;
   font-style: normal;
   font-display: swap;
