@@ -53,7 +53,292 @@
   var LOTS = {
     '001': {
       label: 'Lot 001',
-      docTitle: 'Lot 001 — Mullard ECC83 | UNLISTED',
+      docTitle: 'Lot 001 — Audio Magic M2 | UNLISTED',
+      title: 'Audio Magic M2 <span>— Beeswax Fuse, USA</span>',
+      sub: { ko: '미국 수제 밀랍 퓨즈 · Masterpiece M2 / Ultimate Premier · 1 of 1 Set', en: 'USA hand-built beeswax fuse · Masterpiece M2 / Ultimate Premier · 1 of 1 Set' },
+      edition: '1 of 1 Set · Made to Order',
+      grade: 'Private Offer · Maker Direct',
+      sheetTitle: 'Offer Sheet',
+      sheetKind: 'Private Offer',
+      sheetNo: 'U-101-A',
+      diagram: 'assets/img/diagram-beeswax-fuse.svg',
+      diagramAlt: 'Beeswax fuse — geometric diagram',
+      figLabel: 'Fig. 01 — Beeswax Fuse',
+      useLabel: { ko: '용도', en: 'Use' },
+      uses: [
+        { v: 'amp', ko: '앰프', en: 'Amplifier' },
+        { v: 'source', ko: '소스기기', en: 'Source' },
+        { v: 'both', ko: '앰프 + 소스기기', en: 'Amplifier + source' },
+        { v: 'other', ko: '기타', en: 'Other' }
+      ],
+      cuts: [
+        { ko: '박스·표기 — 모델·정격', en: 'Box and markings — model, rating' },
+        { ko: '엔드 캡 — 좌', en: 'End cap — left' },
+        { ko: '엔드 캡 — 우', en: 'End cap — right' },
+        { ko: '보디 — 밀랍 충전', en: 'Body — beeswax fill' },
+        { ko: '필라멘트', en: 'Filament' },
+        { ko: '각인 — 정격 확인', en: 'Marking — rating check' },
+        { ko: '저항 측정 화면', en: 'Resistance reading' },
+        { ko: '세트 나란히', en: 'Set side by side' }
+      ],
+      rows: [
+        { k: 'Type / Origin', v: 'Audio fuse · Masterpiece Series · Colorado, USA', n: 'Hand-built', nEn: 'Hand-built' },
+        { k: 'Construction', v: 'Beeswax fill · black diamond · hand-built', n: '', nEn: '' },
+        { k: 'Sizes', v: '5 × 20 · 6.3 × 32 · 10 × 38 · 14 × 51 mm', n: '주문 시 선택', nEn: 'Chosen at order' },
+        { k: 'Rating', v: '100 mA – 16 A', n: '주문 시 선택', nEn: 'Chosen at order' },
+        { k: 'Direction', v: 'Non-directional', n: '', nEn: '' },
+        { k: 'Build', v: 'Made to order — 7–10 business days (M2)', n: 'Ultimate Premier 2–5일', nEn: 'Ultimate Premier 2–5 days' },
+        { k: 'Testing', v: 'Each fuse tested to its rated value', n: '', nEn: '' },
+        { k: 'Set', v: '2 pieces — amplifier + source', n: '한 벌', nEn: 'One set' },
+        { k: 'Enquiry', v: 'Private Offer · Invited members only', n: '', nEn: '' },
+        { k: 'Inspector', v: 'U-01 · 2027-01-01', n: '', nEn: '' }
+      ],
+      guarantee: [
+        { ko: '정품 — Audio Magic 본사 직발주 · 제조사 보증', en: 'Authentic — ordered direct from Audio Magic, maker warranty' },
+        { ko: '규격 — 주문한 사이즈·정격(A) 그대로, 개별 테스트 후 출고', en: 'As ordered — size and rating exactly as specified, each fuse tested before dispatch' },
+        { ko: '제작 기간 — M2 7~10영업일 · Ultimate Premier 2~5영업일', en: 'Build time — 7–10 business days (M2) · 2–5 (Ultimate Premier)' },
+        { ko: '검수 — 입고 후 외관·표기·저항 확인', en: 'Inspection — appearance, markings and cold resistance checked on arrival' },
+        { ko: '도착 후 48시간 — 표기·규격이 다르면 전액 환불', en: '48 hours after arrival — full refund if the marking or rating differs' }
+      ],
+      notGuarantee: [
+        { ko: '기기 호환 — 사용 기기의 정격(A)·전압·T/F 확인 필요', en: 'Equipment fit — check your unit’s rating (A), voltage, T/F type' },
+        { ko: '음질 변화 — 기기·환경에 따라 다름', en: 'Change in sound — varies by system and room' },
+        { ko: '규격 외 사용 — 임의 개조·과대 용량', en: 'Use outside the rating — modification, higher value' },
+        { ko: '밀봉 개봉 후 — 교환·환불 불가', en: 'Once unsealed — no exchange or refund' },
+        { ko: '교체 사고 — 정격 미확인 상태의 교체', en: 'Replacement mishap — fitting without confirming the rating' }
+      ]
+    },
+    '002': {
+      label: 'Lot 002',
+      docTitle: 'Lot 002 — Roundale Research | UNLISTED',
+      title: 'Roundale Research <span>— Diamond Cantilever, Japan</span>',
+      sub: { ko: '일본 가와고에 1인 공방 · MC 카트리지 다이아몬드 캔틸레버 리·디자인 · 1 of 1 Slot', en: 'Kawagoe workshop, Japan · MC cartridge diamond cantilever re-design · 1 of 1 Slot' },
+      edition: '1 of 1 Slot · Intake 1.5–2 Months',
+      grade: 'Private Offer · Workshop Direct',
+      sheetTitle: 'Offer Sheet',
+      sheetKind: 'Private Offer',
+      sheetNo: 'U-102-A',
+      diagram: 'assets/img/diagram-diamond-cantilever.svg',
+      diagramAlt: 'Diamond cantilever MC cartridge — geometric diagram',
+      figLabel: 'Fig. 02 — Diamond Cantilever',
+      useLabel: { ko: '작업 범위', en: 'Scope' },
+      uses: [
+        { v: 'redesign', ko: '다이아몬드 캔틸레버 리·디자인', en: 'Diamond cantilever re-design' },
+        { v: 'ruby', ko: '루비 캔틸레버 옵션', en: 'Ruby cantilever option' },
+        { v: 'repair', ko: '수리·상태 문의', en: 'Repair inquiry' },
+        { v: 'other', ko: '기타', en: 'Other' }
+      ],
+      cuts: [
+        { ko: '접수 카트리지 — 상면', en: 'Cartridge received — top' },
+        { ko: '측면 — 캔틸레버 각도', en: 'Side — cantilever angle' },
+        { ko: '기존 스타일러스 상태', en: 'Stylus as received' },
+        { ko: '다이아몬드 캔틸레버 접합', en: 'Diamond cantilever bond' },
+        { ko: '서스펜션·댐퍼', en: 'Suspension and damper' },
+        { ko: '컴플라이언스 조정', en: 'Compliance adjustment' },
+        { ko: '완성 후 정렬 확인', en: 'Alignment after completion' },
+        { ko: '포장·반송', en: 'Packing and return' }
+      ],
+      rows: [
+        { k: 'Type / Origin', v: 'MC cartridge re-design · Kawagoe, Japan', n: 'Workshop direct', nEn: 'Workshop direct' },
+        { k: 'Service', v: 'Diamond cantilever re-design', n: '루비 캔틸레버 옵션', nEn: 'Ruby cantilever option' },
+        { k: 'Scope', v: 'Customer’s own cartridge — received, re-built, returned', n: '1기', nEn: 'One cartridge' },
+        { k: 'Work', v: 'Cantilever re-design · suspension calibration · compliance adjustment', n: '', nEn: '' },
+        { k: 'Intake', v: '1.5–2 months from receipt', n: '접수 순번제', nEn: 'In order of intake' },
+        { k: 'Payment', v: 'On completion — after the work is inspected and approved', n: '', nEn: '' },
+        { k: 'Lineage', v: 'Koetsu restoration lineage, as stated by the workshop', n: '가와고에', nEn: 'Kawagoe' },
+        { k: 'Enquiry', v: 'Private Offer · Invited members only', n: '', nEn: '' },
+        { k: 'Inspector', v: 'U-01 · 2027-01-01', n: '', nEn: '' }
+      ],
+      guarantee: [
+        { ko: '작업 범위 — 고객 카트리지 1기의 다이아몬드 캔틸레버 리·디자인', en: 'Scope — one customer cartridge, diamond cantilever re-design' },
+        { ko: '견적 승인 후 진행 — 접수·상태 확인 뒤 견적을 드립니다', en: 'After approval — inspected first, then quoted, then work begins' },
+        { ko: '작업 전후 사진과 상태 기록', en: 'Photographs and condition notes before and after' },
+        { ko: '정렬·컴플라이언스 조정 후 반송', en: 'Alignment and compliance adjusted before return' },
+        { ko: '왕복 국제배송 보험 — 고가 카트리지는 별도 합의', en: 'Insured round-trip shipping — high-value cartridges agreed separately' }
+      ],
+      notGuarantee: [
+        { ko: '작업 기간 연장 — 왕복 통관·대기 순번', en: 'Longer lead time — customs and intake order' },
+        { ko: '카트리지 내부 손상 — 검수 시 별도 안내', en: 'Inner damage — reported separately after inspection' },
+        { ko: '코일 손상 — 작업 범위 외 별도 견적', en: 'Coil damage — outside scope, quoted separately' },
+        { ko: '작업 후 소리 — 취향과 시스템 매칭', en: 'Sound after work — taste and system matching' },
+        { ko: '사용 후 마모 — 작업 이후의 사용 상태', en: 'Wear after use — condition following the work' }
+      ]
+    },
+    '003': {
+      label: 'Lot 003',
+      docTitle: 'Lot 003 — Ana Mighty Sound | UNLISTED',
+      title: 'Ana Mighty Sound <span>— MC Retip &amp; Rebuild, France</span>',
+      sub: { ko: '프랑스 아틀리에 · MC 리팁·리빌드 · 무료 검수 → 견적 → 작업 · 8~12주', en: 'France atelier · MC retip and rebuild · free inspection → quote → work · 8–12 weeks' },
+      edition: '1 of 1 Slot · 8–12 Weeks',
+      grade: 'Private Offer · Atelier Direct',
+      sheetTitle: 'Offer Sheet',
+      sheetKind: 'Private Offer',
+      sheetNo: 'U-103-A',
+      diagram: 'assets/img/diagram-mc-rebuild.svg',
+      diagramAlt: 'MC cartridge rebuild — geometric diagram',
+      figLabel: 'Fig. 03 — MC Rebuild',
+      useLabel: { ko: '작업 범위', en: 'Scope' },
+      uses: [
+        { v: 'retip', ko: '리팁', en: 'Retip' },
+        { v: 'rebuild', ko: '리빌드', en: 'Rebuild' },
+        { v: 'coil', ko: '코일 리와인드', en: 'Coil rewind' },
+        { v: 'inspect', ko: '검수 먼저', en: 'Inspection first' },
+        { v: 'other', ko: '기타', en: 'Other' }
+      ],
+      cuts: [
+        { ko: '접수 카트리지 — 상면', en: 'Cartridge received — top' },
+        { ko: '측면 — 캔틸레버', en: 'Side — cantilever' },
+        { ko: '스타일러스 — 교체 전', en: 'Stylus — before' },
+        { ko: '코일 저항 측정', en: 'Coil resistance' },
+        { ko: '댐퍼·서스펜션', en: 'Damper and suspension' },
+        { ko: '리팁 완료 후', en: 'After retip' },
+        { ko: '24시간 재생 시험', en: '24-hour playback test' },
+        { ko: '측정 기록·포장', en: 'Measurement record, packing' }
+      ],
+      rows: [
+        { k: 'Type / Origin', v: 'MC cartridge retip · rebuild · France', n: 'Atelier direct', nEn: 'Atelier direct' },
+        { k: 'Process', v: 'Free inspection → quote → approval → work', n: '승인 전 작업 없음', nEn: 'No work before approval' },
+        { k: 'Lead time', v: '8–12 weeks from approval', n: '', nEn: '' },
+        { k: 'Testing', v: '24-hour continuous playback · re-measured after', n: '', nEn: '' },
+        { k: 'Documentation', v: 'Before/after photographs · measurement record', n: '', nEn: '' },
+        { k: 'Scope', v: 'Retip · rebuild · coil rewind · damper replacement', n: '', nEn: '' },
+        { k: 'Return', v: 'Insured round trip — Korea ↔ France', n: '', nEn: '' },
+        { k: 'Enquiry', v: 'Private Offer · Invited members only', n: '', nEn: '' },
+        { k: 'Inspector', v: 'U-01 · 2027-01-01', n: '', nEn: '' }
+      ],
+      guarantee: [
+        { ko: '무료 검수 → 견적 → 승인 후 작업', en: 'Free inspection → quote → work only after approval' },
+        { ko: '견적 승인 전에는 작업하지 않습니다', en: 'No work is started before the quote is approved' },
+        { ko: '작업 전후 사진·측정 기록 동봉', en: 'Before/after photographs and measurement record enclosed' },
+        { ko: '24시간 연속 재생 시험 후 재측정', en: '24-hour continuous playback, then re-measured' },
+        { ko: '왕복 보험 배송 · 도착 후 48시간 확인', en: 'Insured round trip · 48 hours to check on arrival' }
+      ],
+      notGuarantee: [
+        { ko: '작업 기간 연장 — 왕복 통관·대기', en: 'Longer lead time — customs and queue' },
+        { ko: '코일 단선 등 내부 손상 — 검수 시 별도 안내', en: 'Broken coils or inner damage — reported separately after inspection' },
+        { ko: '모델별 호환 — 제조사 규격을 따름', en: 'Model compatibility — per maker specification' },
+        { ko: '작업 후 소리 — 취향과 시스템 매칭', en: 'Sound after work — taste and system matching' },
+        { ko: '사용 후 마모 — 작업 이후의 사용 상태', en: 'Wear after use — condition following the work' }
+      ]
+    },
+    '004': {
+      label: 'Lot 004',
+      docTitle: 'Lot 004 — Schröder Tonearms | UNLISTED',
+      title: 'Schröder Tonearms <span>— Berlin, Hand-built</span>',
+      sub: { ko: '베를린 1인 공방 · 주문생산 자석 베어링 톤암 · N°2 / CB / Die Referenz', en: 'Berlin workshop · made-to-order magnetic-bearing tonearms · N°2 / CB / Die Referenz' },
+      edition: '1 of 1 · Made to Order',
+      grade: 'Private Offer · Workshop Direct',
+      sheetTitle: 'Offer Sheet',
+      sheetKind: 'Private Offer',
+      sheetNo: 'U-104-A',
+      diagram: 'assets/img/diagram-tonearm.svg',
+      diagramAlt: 'Tonearm — geometric diagram',
+      figLabel: 'Fig. 04 — Tonearm',
+      useLabel: { ko: '모델', en: 'Model' },
+      uses: [
+        { v: 'n2', ko: 'N°2', en: 'N°2' },
+        { v: 'cb', ko: 'CB', en: 'CB' },
+        { v: 'referenz', ko: 'Die Referenz', en: 'Die Referenz' },
+        { v: 'sq', ko: 'Die Referenz SQ', en: 'Die Referenz SQ' },
+        { v: 'lt', ko: 'LT', en: 'LT' },
+        { v: 'other', ko: '기타', en: 'Other' }
+      ],
+      cuts: [
+        { ko: '베어링 하우징', en: 'Bearing housing' },
+        { ko: '암대 — 목재 결', en: 'Arm wand — wood grain' },
+        { ko: '카운터웨이트', en: 'Counterweight' },
+        { ko: '헤드셸·리드선', en: 'Headshell and leads' },
+        { ko: '피벗·배선', en: 'Pivot and wiring' },
+        { ko: '암대 길이 확인', en: 'Arm length check' },
+        { ko: '완성 검수', en: 'Final inspection' },
+        { ko: '포장·반송', en: 'Packing and dispatch' }
+      ],
+      rows: [
+        { k: 'Type / Origin', v: 'Tonearm · Berlin, Germany', n: 'Hand-built', nEn: 'Hand-built' },
+        { k: 'Series', v: 'N°2 · BA · CB · Die Referenz · Die Referenz SQ · LT', n: '', nEn: '' },
+        { k: 'Bearing', v: 'Magnetic (Die Referenz) · hybrid ceramic, friction <2 mg (CB)', n: '', nEn: '' },
+        { k: 'Arm wand', v: 'Acacia · Bocote · Ebony · Jacaranda · Bamboo · Carbon', n: '주문 시 선택', nEn: 'Chosen at order' },
+        { k: 'Length', v: '8.5 – 12 in.', n: '', nEn: '' },
+        { k: 'Build', v: 'Hand-built to order · CB from 8 weeks', n: '', nEn: '' },
+        { k: 'Lead time', v: '8 weeks up to 12 months (rosewood CB)', n: '주문 시 확인', nEn: 'Confirmed at order' },
+        { k: 'Enquiry', v: 'Private Offer · Invited members only', n: '', nEn: '' },
+        { k: 'Inspector', v: 'U-01 · 2027-01-01', n: '', nEn: '' }
+      ],
+      guarantee: [
+        { ko: '정품 — 제조사 직발주·주문생산', en: 'Authentic — ordered direct from the maker, built to order' },
+        { ko: '사양 확정 — 모델·암대 목재·길이 주문 시 확정', en: 'Specification fixed at order — model, arm wand wood, length' },
+        { ko: '제조사 주문 확인서 공유', en: 'Maker order confirmation shared' },
+        { ko: '검수 — 입고 후 외관·베어링·배선 확인', en: 'Inspection on arrival — finish, bearing, wiring' },
+        { ko: '왕복 보험 운송', en: 'Insured shipping' }
+      ],
+      notGuarantee: [
+        { ko: '제작 기간 — 8주~최대 12개월(로즈우드 CB)', en: 'Lead time — 8 weeks up to 12 months (rosewood CB)' },
+        { ko: '천연 목재 무늬 편차', en: 'Natural wood grain variation' },
+        { ko: '카트리지 호환 — 별도 확인 필요', en: 'Cartridge compatibility — confirmed separately' },
+        { ko: '소리 매칭 — 시스템·취향', en: 'Sound matching — system and taste' },
+        { ko: '통관 지연', en: 'Customs delays' }
+      ]
+    },
+    '005': {
+      label: 'Lot 005',
+      docTitle: 'Lot 005 — Shindo Laboratory | UNLISTED',
+      title: 'Shindo Laboratory <span>— Cortese 300B, Japan</span>',
+      sub: { ko: '일본 수제 진공관 앰프 · Cortese 300B / Monbrison / Giscours · 100 V·220 V 확인', en: 'Japan hand-built tube amplifier · Cortese 300B / Monbrison / Giscours · 100 V / 220 V confirmed at order' },
+      edition: '1 of 1 Set · Hand-built to Order',
+      grade: 'Private Offer · Maker Direct',
+      sheetTitle: 'Offer Sheet',
+      sheetKind: 'Private Offer',
+      sheetNo: 'U-105-A',
+      diagram: 'assets/img/diagram-tube-amp.svg',
+      diagramAlt: '300B tube amplifier — geometric diagram',
+      figLabel: 'Fig. 05 — 300B Amplifier',
+      useLabel: { ko: '모델', en: 'Model' },
+      uses: [
+        { v: 'cortese', ko: 'Cortese 300B', en: 'Cortese 300B' },
+        { v: 'monbrison', ko: 'Monbrison', en: 'Monbrison' },
+        { v: 'giscours', ko: 'Giscours', en: 'Giscours' },
+        { v: 'montille', ko: 'Montille CV391', en: 'Montille CV391' },
+        { v: 'other', ko: '기타', en: 'Other' }
+      ],
+      cuts: [
+        { ko: '상판 — 모델 표기', en: 'Top plate — model' },
+        { ko: '진공관 — 300B', en: 'Tubes — 300B' },
+        { ko: '출력 트랜스', en: 'Output transformer' },
+        { ko: '배선 — 하부', en: 'Wiring — underside' },
+        { ko: '전압·플러그 표기', en: 'Voltage and plug marking' },
+        { ko: '입력 단자', en: 'Input terminals' },
+        { ko: '검수 후 시운전', en: 'Inspection and test run' },
+        { ko: '포장·반송', en: 'Packing and dispatch' }
+      ],
+      rows: [
+        { k: 'Type / Origin', v: 'Tube amplifier · Japan', n: 'Hand-built', nEn: 'Hand-built' },
+        { k: 'Maker', v: 'Shindo Laboratory · since 1977', n: '', nEn: '' },
+        { k: 'Models', v: 'Cortese 300B · Monbrison · Giscours · Montille CV391', n: '', nEn: '' },
+        { k: 'Build', v: 'Hand-wired, one at a time · made to order', n: '', nEn: '' },
+        { k: 'Parts', v: 'NOS WE300B · vintage stock components', n: '', nEn: '' },
+        { k: 'Voltage', v: '100 V / 220 V — confirmed at order', n: '플러그 포함 확인', nEn: 'Plug confirmed too' },
+        { k: 'Lead time', v: 'Confirmed at order — built one at a time', n: '', nEn: '' },
+        { k: 'Enquiry', v: 'Private Offer · Invited members only', n: '', nEn: '' },
+        { k: 'Inspector', v: 'U-01 · 2027-01-01', n: '', nEn: '' }
+      ],
+      guarantee: [
+        { ko: '정품 — Shindo Laboratory 직발주·주문생산', en: 'Authentic — ordered direct from Shindo Laboratory, built to order' },
+        { ko: '전압·플러그 — 주문 시 100 V / 220 V 확인 후 발주', en: 'Voltage and plug — 100 V / 220 V confirmed at order, then placed' },
+        { ko: '입고 검수 — 배선·외관·진공관 확인', en: 'Inspection on arrival — wiring, finish, tubes' },
+        { ko: '프레이트 보험 운송', en: 'Insured freight shipping' },
+        { ko: '도착 후 48시간 — 표기·사양이 다르면 별도 안내', en: '48 hours after arrival — marking or spec differences handled separately' }
+      ],
+      notGuarantee: [
+        { ko: '제조 기간 — 수작업·주문생산(주문 시 안내)', en: 'Lead time — hand-built to order, confirmed at order' },
+        { ko: '빈티지 부품·NOS 진공관 상태', en: 'Condition of vintage parts and NOS tubes' },
+        { ko: '진공관 수명 — 사용 조건에 따름', en: 'Tube life — depends on use' },
+        { ko: '소리 — 시스템·취향', en: 'Sound — system and taste' },
+        { ko: '100 V 전용 사용 시 — 별도 변압기 필요', en: 'For 100 V units — a separate step-down transformer is needed' }
+      ]
+    },
+    's01': {
+      label: 'Sample S01',
+      docTitle: 'Sample S01 — Mullard ECC83 | UNLISTED',
       title: 'Mullard ECC83 <span>— Blackburn, 1962</span>',
       sub: { ko: 'NOS 매칭 진공관 페어 · 1 of 1 Pair', en: 'NOS matched vacuum tube pair · 1 of 1 Pair' },
       edition: '1 of 1 Pair',
@@ -99,9 +384,9 @@
         { ko: '측정 장비 간 수치 차이 — 기준기 오차 범위', en: 'Differences between testers — within reference tolerance' }
       ]
     },
-    '002': {
-      label: 'Lot 002',
-      docTitle: 'Lot 002 — MC Cartridge Retip | UNLISTED',
+    's02': {
+      label: 'Sample S02',
+      docTitle: 'Sample S02 — MC Cartridge Retip | UNLISTED',
       title: 'MC Cartridge Retip <span>— One Slot</span>',
       sub: { ko: 'MC 카트리지 리팁 슬롯 · 1 of 1 Slot', en: 'MC cartridge retip slot · 1 of 1 Slot' },
       edition: '1 of 1 Slot',
@@ -147,9 +432,9 @@
         { ko: '사용 후 마모 — 리팁 이후의 사용 상태', en: 'Wear after use — condition following the retip' }
       ]
     },
-    '003': {
-      label: 'Lot 003',
-      docTitle: 'Lot 003 — Audiophile Fuse | UNLISTED',
+    's03': {
+      label: 'Sample S03',
+      docTitle: 'Sample S03 — Audiophile Fuse | UNLISTED',
       title: 'Audiophile Fuse <span>— 5 × 20 mm, 2 A</span>',
       sub: { ko: '오디오파일 퓨즈 1세트 · 1 of 1 Set', en: 'Audiophile fuse set · 1 of 1 Set' },
       edition: '1 of 1 Set',
@@ -218,9 +503,31 @@
     document.getElementById('lotSub').textContent = lot.sub[lang];
     document.getElementById('factEdition').textContent = lot.edition;
     document.getElementById('factGrade').textContent = lot.grade;
+    var factNote = document.getElementById('factNote');
+    if (factNote) {
+      factNote.textContent = (lot.sheetKind === 'Private Offer')
+        ? (lang === 'en' ? 'Private Offer · Invited members, by enquiry' : 'Private Offer · 초대 회원 문의')
+        : 'Sample — 시안 예시';
+    }
     document.getElementById('sheetNo').textContent = lot.sheetNo;
+    var sheetH = document.getElementById('sheetH');
+    if (sheetH) { sheetH.textContent = lot.sheetTitle || 'Matching Sheet'; }
+    var sheetKind = document.getElementById('sheetKind');
+    if (sheetKind) { sheetKind.textContent = lot.sheetKind || 'Sample'; }
+    var useLabel = document.getElementById('oUseLabel');
+    if (useLabel && lot.useLabel) { useLabel.textContent = lot.useLabel[lang]; }
+    var useSel = document.getElementById('oUse');
+    if (useSel && lot.uses) {
+      useSel.innerHTML = '';
+      lot.uses.forEach(function (u) {
+        var opt = document.createElement('option');
+        opt.value = u.v;
+        opt.textContent = u[lang];
+        useSel.appendChild(opt);
+      });
+    }
     document.getElementById('plateLabel').textContent = lot.figLabel;
-    document.getElementById('plateTag').textContent = 'Plate ' + code + ' — Diagram';
+    document.getElementById('plateTag').textContent = lot.plateTag || ('Plate ' + code.toUpperCase() + ' — Diagram');
 
     var img = document.getElementById('lotDiagram');
     img.src = lot.diagram;

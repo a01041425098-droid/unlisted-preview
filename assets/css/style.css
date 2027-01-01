@@ -666,6 +666,12 @@ body.page-gate::before {
   .notes li:last-child { border-bottom: 0; }
 }
 
+/* prototype appendix — sample lots below the week's Private Offer */
+.proto-lots { margin-top: clamp(52px, 7vw, 96px); }
+.proto-lots .sec-head em { font-style: italic; color: var(--muted); }
+.proto-lots .lots .lot-row:first-child { border-top: 0; }
+.proto-lots .lot-row__title { font-size: clamp(22px, 2.2vw, 28px); }
+
 /* ============================================================
    PAGE 3 — LOT DETAIL
    ============================================================ */
@@ -706,6 +712,7 @@ body.page-gate::before {
 .lot-facts .label { display: block; margin-bottom: 6px; font-size: 9px; color: var(--soft); }
 .lot-facts li > span:last-child { font-size: 12.5px; letter-spacing: 0.04em; color: var(--ink); }
 .lot-facts .chip { font-size: 10px; }
+#factNote { white-space: normal; letter-spacing: 0.12em; line-height: 1.6; }
 .lot-facts__status { display: inline-flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
 .lot-facts__closing { font-size: 11px !important; letter-spacing: 0.1em !important; color: var(--muted) !important; white-space: nowrap; }
 
