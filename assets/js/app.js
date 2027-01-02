@@ -61,8 +61,9 @@
       sheetTitle: 'Offer Sheet',
       sheetKind: 'Private Offer',
       sheetNo: 'U-101-A',
-      diagram: 'assets/img/diagram-beeswax-fuse.svg',
-      diagramAlt: 'Beeswax fuse — geometric diagram',
+      diagram: 'assets/img/visual-beeswax-fuse.webp',
+      diagramSet: 'assets/img/visual-beeswax-fuse-480.webp 480w, assets/img/visual-beeswax-fuse.webp 1152w',
+      diagramAlt: 'Beeswax audio fuse — representative studio visual',
       figLabel: 'Fig. 01 — Beeswax Fuse',
       useLabel: { ko: '용도', en: 'Use' },
       uses: [
@@ -118,8 +119,9 @@
       sheetTitle: 'Offer Sheet',
       sheetKind: 'Private Offer',
       sheetNo: 'U-102-A',
-      diagram: 'assets/img/diagram-diamond-cantilever.svg',
-      diagramAlt: 'Diamond cantilever MC cartridge — geometric diagram',
+      diagram: 'assets/img/visual-diamond-cantilever.webp',
+      diagramSet: 'assets/img/visual-diamond-cantilever-480.webp 480w, assets/img/visual-diamond-cantilever.webp 1152w',
+      diagramAlt: 'Diamond cantilever MC cartridge — representative studio visual',
       figLabel: 'Fig. 02 — Diamond Cantilever',
       useLabel: { ko: '작업 범위', en: 'Scope' },
       uses: [
@@ -174,8 +176,9 @@
       sheetTitle: 'Offer Sheet',
       sheetKind: 'Private Offer',
       sheetNo: 'U-103-A',
-      diagram: 'assets/img/diagram-mc-rebuild.svg',
-      diagramAlt: 'MC cartridge rebuild — geometric diagram',
+      diagram: 'assets/img/visual-mc-rebuild.webp',
+      diagramSet: 'assets/img/visual-mc-rebuild-480.webp 480w, assets/img/visual-mc-rebuild.webp 1152w',
+      diagramAlt: 'MC cartridge rebuild atelier bench — representative studio visual',
       figLabel: 'Fig. 03 — MC Rebuild',
       useLabel: { ko: '작업 범위', en: 'Scope' },
       uses: [
@@ -231,8 +234,9 @@
       sheetTitle: 'Offer Sheet',
       sheetKind: 'Private Offer',
       sheetNo: 'U-104-A',
-      diagram: 'assets/img/diagram-tonearm.svg',
-      diagramAlt: 'Tonearm — geometric diagram',
+      diagram: 'assets/img/visual-tonearm.webp',
+      diagramSet: 'assets/img/visual-tonearm-480.webp 480w, assets/img/visual-tonearm.webp 1152w',
+      diagramAlt: 'Wood-wand tonearm on a slate plinth — representative studio visual',
       figLabel: 'Fig. 04 — Tonearm',
       useLabel: { ko: '모델', en: 'Model' },
       uses: [
@@ -289,8 +293,9 @@
       sheetTitle: 'Offer Sheet',
       sheetKind: 'Private Offer',
       sheetNo: 'U-105-A',
-      diagram: 'assets/img/diagram-tube-amp.svg',
-      diagramAlt: '300B tube amplifier — geometric diagram',
+      diagram: 'assets/img/visual-tube-amp.webp',
+      diagramSet: 'assets/img/visual-tube-amp-480.webp 480w, assets/img/visual-tube-amp.webp 1152w',
+      diagramAlt: '300B vacuum tube amplifier — representative studio visual',
       figLabel: 'Fig. 05 — 300B Amplifier',
       useLabel: { ko: '모델', en: 'Model' },
       uses: [
@@ -344,8 +349,9 @@
       edition: '1 of 1 Pair',
       grade: 'Curator Grade A+ · Measured',
       sheetNo: 'U-001-A',
-      diagram: 'assets/img/diagram-tube.svg',
-      diagramAlt: 'ECC83 matched pair — geometric diagram',
+      diagram: 'assets/img/visual-tube-pair.webp',
+      diagramSet: 'assets/img/visual-tube-pair-480.webp 480w, assets/img/visual-tube-pair.webp 1152w',
+      diagramAlt: 'Matched pair of ECC83 vacuum tubes — representative studio visual',
       figLabel: 'Fig. 01 — ECC83 / 12AX7',
       cuts: [
         { ko: '정면 라벨 — 제조사 · 코드', en: 'Front label — maker, code' },
@@ -392,8 +398,9 @@
       edition: '1 of 1 Slot',
       grade: 'Curator Service · Diagnosed',
       sheetNo: 'U-002-A',
-      diagram: 'assets/img/diagram-cartridge.svg',
-      diagramAlt: 'MC cartridge — geometric diagram',
+      diagram: 'assets/img/visual-cartridge.webp',
+      diagramSet: 'assets/img/visual-cartridge-480.webp 480w, assets/img/visual-cartridge.webp 1152w',
+      diagramAlt: 'MC cartridge with ruby cantilever — representative studio visual',
       figLabel: 'Fig. 02 — MC Cartridge',
       cuts: [
         { ko: '상면 — 모델 · 마운트', en: 'Top view — model, mount' },
@@ -440,8 +447,9 @@
       edition: '1 of 1 Set',
       grade: 'Curator Grade A · Sealed',
       sheetNo: 'U-003-A',
-      diagram: 'assets/img/diagram-fuse.svg',
-      diagramAlt: 'Slow-blow fuse — geometric diagram',
+      diagram: 'assets/img/visual-fuse.webp',
+      diagramSet: 'assets/img/visual-fuse-480.webp 480w, assets/img/visual-fuse.webp 1152w',
+      diagramAlt: 'Audiophile fuse — representative studio visual',
       figLabel: 'Fig. 03 — Slow-blow fuse',
       cuts: [
         { ko: '정면 — 표기 확인', en: 'Front — markings' },
@@ -527,9 +535,10 @@
       });
     }
     document.getElementById('plateLabel').textContent = lot.figLabel;
-    document.getElementById('plateTag').textContent = lot.plateTag || ('Plate ' + code.toUpperCase() + ' — Diagram');
+    document.getElementById('plateTag').textContent = lot.plateTag || ('Plate ' + code.toUpperCase() + ' — Studio Visual');
 
     var img = document.getElementById('lotDiagram');
+    img.srcset = lot.diagramSet;
     img.src = lot.diagram;
     img.alt = lot.diagramAlt;
 
