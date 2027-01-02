@@ -17,6 +17,32 @@
   function ssSet(key, value) { try { sessionStorage.setItem(key, value); return true; } catch (e) { return false; } }
   function pad(n) { return (n < 10 ? '0' : '') + n; }
 
+  /* ---------- ?ref= : opaque invitation-source code (e.g. a01, r07) ----------
+     Session-only: the 3-character code is kept in sessionStorage for this tab.
+     No cookies, no banner, no personal data — nothing but the code itself. */
+  var REF_KEY = 'unlisted_ref';
+  var REF_RE = /^[a-z][0-9]{2}$/;
+
+  function validRef(v) {
+    v = String(v || '').toLowerCase();
+    return REF_RE.test(v) ? v : '';
+  }
+  function urlRef() {
+    try { return validRef(new URLSearchParams(location.search).get('ref')); } catch (e) { return ''; }
+  }
+  function withRef(href) {
+    if (!refCode || !href) { return href; }
+    if (/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href) || href.charAt(0) === '#') { return href; }
+    var hash = '';
+    var hi = href.indexOf('#');
+    if (hi !== -1) { hash = href.slice(hi); href = href.slice(0, hi); }
+    if (/([?&])ref=/.test(href)) { return href + hash; }
+    return href + (href.indexOf('?') === -1 ? '?' : '&') + 'ref=' + refCode + hash;
+  }
+
+  var refCode = urlRef();
+  if (refCode) { ssSet(REF_KEY, refCode); } else { refCode = validRef(ssGet(REF_KEY)); }
+
   var lang = 'ko';
   var savedLang = read(LANG_KEY);
   if (savedLang === 'en' || savedLang === 'ko') { lang = savedLang; }
@@ -24,8 +50,25 @@
   /* ---------- GATE: members area requires an invitation pass ---------- */
   if (document.body.getAttribute('data-guard') === 'member' && ssGet(PASS_KEY) !== DEMO_CODE) {
     var file = location.pathname.split('/').pop() || 'offers.html';
-    location.replace('index.html?next=' + encodeURIComponent(file));
+    location.replace('index.html?next=' + encodeURIComponent(file) + (refCode ? '&ref=' + refCode : ''));
     return;
+  }
+
+  /* keep the opaque ?ref= visible in the page URL and on internal links */
+  if (refCode) {
+    if (urlRef() !== refCode) {
+      try {
+        var refUrl = new URL(location.href);
+        refUrl.searchParams.set('ref', refCode);
+        history.replaceState(null, '', refUrl.pathname + refUrl.search + refUrl.hash);
+      } catch (e) { /* URL API unavailable: links below still carry ref */ }
+    }
+    var refLinks = document.querySelectorAll('a[href]');
+    for (var rl = 0; rl < refLinks.length; rl++) {
+      var rh = refLinks[rl].getAttribute('href');
+      var rn = withRef(rh);
+      if (rn !== rh) { refLinks[rl].setAttribute('href', rn); }
+    }
   }
 
   /* ---------- copy ---------- */
@@ -678,7 +721,7 @@
         var next = 'offers.html';
         try { next = new URLSearchParams(location.search).get('next') || 'offers.html'; } catch (err) { next = 'offers.html'; }
         if (!/^[a-z]+\.html$/.test(next)) { next = 'offers.html'; }
-        location.href = next;
+        location.href = withRef(next);
       } else {
         setMsg(inviteMsg, 'invInvalid');
         codeInput.select();
