@@ -1,2 +1,8 @@
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /offers.html
+Disallow: /lot.html
+Disallow: /archive.html
+Disallow: /deposit.html
+
+Sitemap: https://unlistedobjects.com/sitemap.xml
