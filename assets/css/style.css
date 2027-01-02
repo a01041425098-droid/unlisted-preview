@@ -430,7 +430,60 @@ input[aria-invalid="true"] { border-bottom-color: var(--ink); }
 /* ============================================================
    PAGE 1 — GATE
    ============================================================ */
-.page-gate { background: var(--ivory); }
+.page-gate { background: #0A0A0C; color: var(--light); }
+/* 2027-01-02 · dark museum cover: raking golden macro still at 0.36 behind the monogram,
+   with a radial dark vignette so the wordmark, invitation field and buttons stay razor-legible. */
+.gate-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: #0A0A0C url('../img/hero-gate-bg.webp?v=20270102b') 50% 44% / cover no-repeat;
+  opacity: 0.36;
+}
+.gate-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 76% 70% at 50% 44%, rgba(10, 10, 12, 0) 0%, rgba(10, 10, 12, 0.10) 34%, rgba(10, 10, 12, 0.66) 72%, #0A0A0C 100%),
+    linear-gradient(180deg, rgba(10, 10, 12, 0.78) 0%, rgba(10, 10, 12, 0.22) 16%, rgba(10, 10, 12, 0) 34%, rgba(10, 10, 12, 0) 66%, rgba(10, 10, 12, 0.55) 88%, #0A0A0C 100%);
+}
+.gate-top, .gate, .gate-foot { position: relative; z-index: 2; }
+.page-gate .label { color: rgba(242, 240, 235, 0.58); }
+.page-gate .gate-lead { color: #F5F3EE; }
+.page-gate .gate-sub { color: rgba(242, 240, 235, 0.68); }
+.page-gate .gate-caption { color: rgba(242, 240, 235, 0.66); }
+.page-gate .lang-switch button { color: rgba(242, 240, 235, 0.52); }
+.page-gate .lang-switch button[aria-pressed="true"] { color: var(--light); border-bottom-color: var(--light); }
+.page-gate .lang-switch button:hover { color: var(--light); }
+.page-gate .lang-switch i { color: rgba(242, 240, 235, 0.28); }
+.page-gate .invite { text-align: left; }
+.page-gate input[type="text"], .page-gate input[type="email"] {
+  color: var(--light);
+  border-bottom-color: rgba(242, 240, 235, 0.32);
+}
+.page-gate input::placeholder { color: rgba(242, 240, 235, 0.4); }
+.page-gate input:focus { border-bottom-color: var(--light); }
+.page-gate input[aria-invalid="true"] { border-bottom-color: #D9B98C; }
+.page-gate .btn { background: #F2F0EB; border-color: #F2F0EB; color: #0A0A0C; }
+.page-gate .btn:hover { background: transparent; color: #F2F0EB; }
+.page-gate .btn:focus-visible { outline-color: #F2F0EB; }
+.page-gate .link-arrow, .page-gate .link-arrow--btn {
+  color: var(--light);
+  border-bottom-color: rgba(242, 240, 235, 0.32);
+}
+.page-gate .link-arrow:hover, .page-gate .link-arrow--btn:hover { border-bottom-color: var(--light); }
+.page-gate .link-arrow--btn:focus-visible { outline-color: #F2F0EB; }
+.page-gate .gate-rule { color: rgba(242, 240, 235, 0.48); }
+.page-gate .gate-rule::before, .page-gate .gate-rule::after { background: rgba(242, 240, 235, 0.16); }
+.page-gate .msg { color: rgba(242, 240, 235, 0.64); }
+.page-gate .msg--ok { color: var(--light); }
+.page-gate .fineprint { color: rgba(242, 240, 235, 0.5); }
+.page-gate .gate-counter { color: rgba(242, 240, 235, 0.5); }
+.page-gate .gate-foot { color: rgba(242, 240, 235, 0.52); }
+.page-gate .gate-foot i { color: rgba(242, 240, 235, 0.24); }
+.page-gate .gate-foot__proto { color: rgba(242, 240, 235, 0.42); }
 .gate-top {
   width: 100%;
   max-width: var(--max);
@@ -551,7 +604,7 @@ body.page-gate::before {
   content: "";
   position: fixed;
   inset: 14px;
-  border: 1px solid var(--line-soft);
+  border: 1px solid rgba(242, 240, 235, 0.13);
   pointer-events: none;
   z-index: 1;
 }
@@ -559,6 +612,12 @@ body.page-gate::before {
   body.page-gate::before { display: none; }
   .gate-foot { padding-bottom: 22px; }
   .gate-foot__proto { margin-left: 0; flex-basis: 100%; text-align: center; }
+}
+@media (max-width: 520px) {
+  .gate-bg { background-position: 54% 46%; opacity: 0.34; }
+}
+@media (prefers-reduced-motion: reduce) and (min-width: 1px) {
+  .gate-bg { transition: none; }
 }
 
 /* ============================================================
